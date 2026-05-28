@@ -1,0 +1,64 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+body {
+  background-color: #F3F6FA;
+  color: #1F2937;
+  font-family: 'Manrope', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E2E8F0;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #CBD5E1;
+}
+
+/* Micro-interaction classes */
+.hover-lift {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.03);
+}
+
+.custom-transition {
+  transition: all 200ms ease;
+}
+
+/* Custom styles for Recharts Tooltip */
+.recharts-default-tooltip {
+  border: 1px solid #F1F5F9 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05) !important;
+  background-color: rgba(255, 255, 255, 0.98) !important;
+}
+
+/* Custom vector grid backgrounds for metric cards */
+.wave-bg-gray {
+  background-image: radial-gradient(circle at 100% 0%, rgba(226, 232, 240, 0.25) 0%, transparent 60%);
+}
+.wave-bg-amber {
+  background-image: radial-gradient(circle at 100% 0%, rgba(253, 230, 138, 0.4) 0%, transparent 60%);
+}
+.wave-bg-red {
+  background-image: radial-gradient(circle at 100% 0%, rgba(254, 202, 202, 0.4) 0%, transparent 60%);
+}
